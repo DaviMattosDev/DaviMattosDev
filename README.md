@@ -4,11 +4,24 @@
 
 Transformo dados dispersos em soluções que ajudam pessoas e empresas a tomar decisões melhores. Trabalho na interseção entre análise de negócios, engenharia de dados, desenvolvimento de software e inteligência artificial aplicada.
 
-[Projetos públicos](#projetos-em-destaque) · [Competências](#competências-técnicas) · [Certificações](#certificações) · [English summary](#english-summary) · [Repositórios](https://github.com/DaviMattosDev?tab=repositories)
+[Foxy Nexus](#foxy-nexus--projeto-autoral) · [Projetos públicos](#projetos-em-destaque) · [Competências](#competências-técnicas) · [Certificações](#certificações) · [English summary](#english-summary) · [Repositórios](https://github.com/DaviMattosDev?tab=repositories)
 
 ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-172554?style=flat-square)
 ![Data Engineering](https://img.shields.io/badge/Data%20Engineering-0F766E?style=flat-square)
 ![AI & Automation](https://img.shields.io/badge/AI%20%26%20Automation-C2410C?style=flat-square)
+
+## Foxy Nexus — projeto autoral
+
+**Foxy Nexus ETL Studio | Data Engineering & Business Intelligence**
+
+Projeto autoral da **Foxy Automate** para tornar a engenharia de dados mais acessível. O objetivo é oferecer uma ferramenta visual de ETL para desktop, com processamento local e uma experiência intuitiva para estudantes, analistas e profissionais de dados.
+
+- **Design visual de pipelines:** organização de fluxos de extração, transformação e carga.
+- **Processamento de dados:** Python, Polars e DuckDB, com foco em eficiência e baixo custo operacional.
+- **Integrações:** arquivos CSV, Excel e Parquet, bancos de dados e evolução dos conectores.
+- **Modelagem analítica:** preparação de dados para BI, com workflows, jobs e dataflows.
+
+**Status:** em desenvolvimento, com proposta de código aberto. O repositório ainda é privado; a disponibilização pública depende da preparação do lançamento.
 
 ## Projetos em destaque
 
@@ -33,8 +46,6 @@ Uma seleção de projetos públicos que demonstra diferentes competências — d
 
 **Software e automação inteligente** — desenvolvimento de aplicações, integrações, ferramentas de produtividade e soluções com IA aplicada.
 
-Também desenvolvo uma ferramenta visual de ETL desktop, voltada à preparação de dados e à simplificação de fluxos de trabalho analíticos. O projeto está em desenvolvimento.
-
 *Projetos corporativos e código de acesso restrito não são disponibilizados neste portfólio. Posso discutir abordagens e aprendizados técnicos respeitando a confidencialidade.*
 
 ## Competências técnicas
@@ -47,10 +58,15 @@ Também desenvolvo uma ferramenta visual de ETL desktop, voltada à preparação
 | **IA aplicada** | Machine Learning · NLP · LLMs · Scikit-learn · PyTorch · Agentes de IA |
 | **Desenvolvimento** | APIs REST · FastAPI · JavaScript/TypeScript · React · Next.js |
 | **Infraestrutura & automação** | Git · GitHub Actions · Docker · Linux · Vercel |
+| **Cloud Computing** | Microsoft Azure · Amazon Web Services (AWS) · fundamentos de segurança, governança e custos em nuvem |
 
 ## Certificações
 
-- **AI Agent Manager Professional Certification (AIAM™)** — CertiProf
+| Certificação | Instituição | Área |
+| :--- | :--- | :--- |
+| **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft | Cloud Computing / Azure |
+| **AWS Certified Cloud Practitioner** | Amazon Web Services | Cloud Computing / AWS |
+| **AI Agent Manager Professional Certification (AIAM™)** | CertiProf | Inteligência artificial / Agentes de IA |
 
 ## Como trabalho
 
@@ -63,7 +79,11 @@ Também desenvolvo uma ferramenta visual de ETL desktop, voltada à preparação
 
 I work across **Business Intelligence, Data Engineering, and applied AI**, building data pipelines, analytical dashboards, integrations, and automation solutions. My public portfolio includes machine learning, experimental language models, analytical applications, and scientific visualization. I am interested in connecting business problems with maintainable, practical technology.
 
-**Core skills:** Python, SQL, Power BI, DAX, ETL/ELT, dimensional modeling, APIs, automation, and applied machine learning.
+**Featured personal project:** Foxy Nexus ETL Studio, a visual, local-first desktop ETL tool in development, with an intended open-source release.
+
+**Certifications:** Microsoft Certified: Azure Fundamentals (AZ-900), AWS Certified Cloud Practitioner, and CertiProf AI Agent Manager Professional Certification (AIAM™).
+
+**Core skills:** Python, SQL, Power BI, DAX, ETL/ELT, dimensional modeling, APIs, automation, cloud fundamentals, and applied machine learning.
 
 ---
 
