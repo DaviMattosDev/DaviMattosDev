@@ -4,7 +4,7 @@
 
 Transformo dados dispersos em soluções que ajudam pessoas e empresas a tomar decisões melhores. Trabalho na interseção entre análise de negócios, engenharia de dados, desenvolvimento de software e inteligência artificial aplicada.
 
-[Foxy Nexus](#foxy-nexus--projeto-autoral) · [Projetos públicos](#projetos-em-destaque) · [Competências](#competências-técnicas) · [Certificações](#certificações) · [English summary](#english-summary) · [Repositórios](https://github.com/DaviMattosDev?tab=repositories)
+[Foxy Nexus](https://github.com/DaviMattosDev/DaviMattosDev#foxy-nexus--projeto-autoral) · [Projetos públicos](https://github.com/DaviMattosDev/DaviMattosDev#projetos-em-destaque) · [Competências](https://github.com/DaviMattosDev/DaviMattosDev#competências-técnicas) · [Certificações](https://github.com/DaviMattosDev/DaviMattosDev#certificações) · [English summary](https://github.com/DaviMattosDev/DaviMattosDev#english-summary) · [Repositórios](https://github.com/DaviMattosDev?tab=repositories)
 
 ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-172554?style=flat-square)
 ![Data Engineering](https://img.shields.io/badge/Data%20Engineering-0F766E?style=flat-square)
