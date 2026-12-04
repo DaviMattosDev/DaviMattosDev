@@ -14,6 +14,8 @@ Transformo dados dispersos em soluções que ajudam pessoas e empresas a tomar d
 
 **Foxy Nexus ETL Studio | Data Engineering & Business Intelligence**
 
+**[Conheça o portal do Foxy Nexus](https://nexus.foxyautomate.com.br/)** · Experimente a demo no navegador e baixe o manual em PDF.
+
 Projeto autoral da **Foxy Automate** para tornar a engenharia de dados mais acessível. O objetivo é oferecer uma ferramenta visual de ETL para desktop, com processamento local e uma experiência intuitiva para estudantes, analistas e profissionais de dados.
 
 - **Design visual de pipelines:** organização de fluxos de extração, transformação e carga.
