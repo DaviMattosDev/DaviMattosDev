@@ -89,6 +89,6 @@ I work across **Business Intelligence, Data Engineering, and applied AI**, build
 
 ---
 
-**Contato profissional:** [GitHub @DaviMattosDev](https://github.com/DaviMattosDev)
+**Contato profissional:** [LinkedIn | Davi Mattos](https://www.linkedin.com/in/davi-mattos-5a39b3288)
 
 Obrigado pela visita! · Thanks for stopping by.
